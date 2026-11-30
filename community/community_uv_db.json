@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "disclaimer_key": "CommunityDbDisclaimer",
   "generations": [
     {
@@ -6843,6 +6843,23 @@
               },
               "date_found": "2026-10-18",
               "notes": "stable4060tieagleoc"
+            },
+            {
+              "preset_id": "ada-4060-ti-48145cc8c1e9",
+              "board": "NVIDIA Reference",
+              "freq_mhz": 2857,
+              "voltage_mv": 985,
+              "power_limit_pct": null,
+              "vram_offset_mhz": null,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-11-28",
+              "notes": ""
             }
           ]
         },
