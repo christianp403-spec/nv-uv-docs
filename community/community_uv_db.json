@@ -6719,6 +6719,23 @@
               },
               "date_found": "2026-11-25",
               "notes": ""
+            },
+            {
+              "preset_id": "ada-4070-c9af3a837977",
+              "board": "Palit Dual",
+              "freq_mhz": 2805,
+              "voltage_mv": 1025,
+              "power_limit_pct": null,
+              "vram_offset_mhz": 1302,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-02",
+              "notes": ""
             }
           ]
         },
