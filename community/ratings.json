@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "ratings": {
     "ada-4050-laptop-gpu-b241b35d4323": {
       "avg": 4,
@@ -31,8 +31,8 @@
       "votes": 1
     },
     "ada-4060-ti-d2c54c155651": {
-      "avg": 4,
-      "votes": 3
+      "avg": 3.75,
+      "votes": 4
     },
     "ada-4070-6ca335661436": {
       "avg": 1,
@@ -243,8 +243,8 @@
       "votes": 1
     },
     "amp-3060-f20094d9fc49": {
-      "avg": 3,
-      "votes": 2
+      "avg": 3.33,
+      "votes": 3
     },
     "amp-3060-f468f43dda5f": {
       "avg": 4.33,
@@ -427,8 +427,8 @@
       "votes": 1
     },
     "bw-5060-ti-e0614d457b50": {
-      "avg": 1,
-      "votes": 1
+      "avg": 2.5,
+      "votes": 2
     },
     "bw-5060-ti-e08122c48d09": {
       "avg": 3,
@@ -507,8 +507,8 @@
       "votes": 2
     },
     "bw-5070-b8753ff8a9d8": {
-      "avg": 4.23,
-      "votes": 13
+      "avg": 4.14,
+      "votes": 14
     },
     "bw-5070-bca7fcff913f": {
       "avg": 4,
