@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "disclaimer_key": "CommunityDbDisclaimer",
   "generations": [
     {
@@ -3949,6 +3949,23 @@
               },
               "date_found": "2026-11-27",
               "notes": "Custom mode; most of AAA games tested; additional VRAM boost (starts dropping frames when set higher)"
+            },
+            {
+              "preset_id": "bw-5060-laptop-gpu-9103340f7793",
+              "board": "ASUS TUF Gaming F16 (FX608JMR)",
+              "freq_mhz": 2940,
+              "voltage_mv": 890,
+              "power_limit_pct": null,
+              "vram_offset_mhz": 1000,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-06",
+              "notes": ""
             }
           ]
         },
