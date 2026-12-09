@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "ratings": {
     "ada-4050-laptop-gpu-b241b35d4323": {
       "avg": 4,
@@ -124,6 +124,10 @@
     },
     "ada-4070-ti-f9320eb6c1a7": {
       "avg": 5,
+      "votes": 1
+    },
+    "ada-4070-ti-super-168df92b9cd0": {
+      "avg": 4,
       "votes": 1
     },
     "ada-4070-ti-super-2572f7129c66": {
