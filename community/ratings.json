@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "ratings": {
     "ada-4050-laptop-gpu-b241b35d4323": {
       "avg": 4,
@@ -464,7 +464,7 @@
     },
     "bw-5070-41ea5724ace4": {
       "avg": 2,
-      "votes": 1
+      "votes": 2
     },
     "bw-5070-440f7fa0491e": {
       "avg": 3.63,
@@ -731,8 +731,8 @@
       "votes": 1
     },
     "bw-5080-72a1628e2493": {
-      "avg": 3.86,
-      "votes": 7
+      "avg": 3.75,
+      "votes": 8
     },
     "bw-5080-84456957d8a9": {
       "avg": 4.67,
