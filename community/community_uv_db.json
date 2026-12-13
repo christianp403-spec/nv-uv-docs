@@ -3785,6 +3785,23 @@
               },
               "date_found": "2026-12-03",
               "notes": ""
+            },
+            {
+              "preset_id": "bw-5060-ti-95f080f0b2fa",
+              "board": "Gigabyte Aurorus AI Box eGPU Tb4",
+              "freq_mhz": 3082,
+              "voltage_mv": 965,
+              "power_limit_pct": null,
+              "vram_offset_mhz": 3000,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-13",
+              "notes": ""
             }
           ]
         },
