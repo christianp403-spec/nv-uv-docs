@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "disclaimer_key": "CommunityDbDisclaimer",
   "generations": [
     {
@@ -4000,6 +4000,23 @@
               },
               "date_found": "2026-12-06",
               "notes": ""
+            },
+            {
+              "preset_id": "bw-5060-laptop-gpu-552cb3b6650c",
+              "board": "LENOVO LOQ IRX10",
+              "freq_mhz": 2587,
+              "voltage_mv": 860,
+              "power_limit_pct": null,
+              "vram_offset_mhz": 1500,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-17",
+              "notes": "Very cool temps when undervolting and limiting CPU wattage as well."
             }
           ]
         },
@@ -5819,6 +5836,23 @@
                 "url": ""
               },
               "date_found": "2026-09-22",
+              "notes": ""
+            },
+            {
+              "preset_id": "ada-4070-ti-super-33863f1461f4",
+              "board": "AD102",
+              "freq_mhz": 3000,
+              "voltage_mv": 1050,
+              "power_limit_pct": 100,
+              "vram_offset_mhz": 0,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-17",
               "notes": ""
             }
           ]
