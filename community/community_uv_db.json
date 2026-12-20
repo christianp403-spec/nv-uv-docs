@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "disclaimer_key": "CommunityDbDisclaimer",
   "generations": [
     {
@@ -5628,6 +5628,23 @@
               },
               "date_found": "2026-11-07",
               "notes": ""
+            },
+            {
+              "preset_id": "ada-4080-5d8f37821b2c",
+              "board": "PNY",
+              "freq_mhz": 2805,
+              "voltage_mv": 975,
+              "power_limit_pct": 100,
+              "vram_offset_mhz": 0,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-19",
+              "notes": "Scanner errors start at 2850@975. Passed 30 min 120fps + Time Spy: -44 W, -1.2% gfx vs stock"
             }
           ]
         },
