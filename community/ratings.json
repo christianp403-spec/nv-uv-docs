@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "ratings": {
     "ada-4050-laptop-gpu-b241b35d4323": {
       "avg": 4,
@@ -310,17 +310,21 @@
       "avg": 2,
       "votes": 2
     },
+    "amp-3070-90b9778f2a14": {
+      "avg": 5,
+      "votes": 1
+    },
     "amp-3070-95ec94ba9a94": {
       "avg": 1,
       "votes": 1
     },
     "amp-3070-ac4e111489af": {
-      "avg": 4.6,
-      "votes": 5
+      "avg": 4,
+      "votes": 6
     },
     "amp-3070-bb3d16c9962a": {
       "avg": 5,
-      "votes": 1
+      "votes": 2
     },
     "amp-3070-e625fe802e4d": {
       "avg": 4.67,
