@@ -66,6 +66,10 @@
       "avg": 3,
       "votes": 1
     },
+    "ada-4070-laptop-gpu-9506479f551d": {
+      "avg": 5,
+      "votes": 1
+    },
     "ada-4070-super-43c1e29e93c7": {
       "avg": 4,
       "votes": 5
@@ -747,8 +751,8 @@
       "votes": 1
     },
     "bw-5080-84456957d8a9": {
-      "avg": 4.67,
-      "votes": 3
+      "avg": 4.75,
+      "votes": 4
     },
     "bw-5080-84e0efa0162d": {
       "avg": 4.33,
