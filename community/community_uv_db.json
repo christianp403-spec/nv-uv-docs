@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "disclaimer_key": "CommunityDbDisclaimer",
   "generations": [
     {
@@ -1883,6 +1883,23 @@
               },
               "date_found": "2026-11-17",
               "notes": "Cold and Powerful"
+            },
+            {
+              "preset_id": "bw-5080-e9936af4e87d",
+              "board": "NVIDIA Founders Edition",
+              "freq_mhz": 3120,
+              "voltage_mv": 975,
+              "power_limit_pct": 108,
+              "vram_offset_mhz": 0,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-22",
+              "notes": ""
             }
           ]
         },
@@ -2789,6 +2806,23 @@
               },
               "date_found": "2026-12-03",
               "notes": "ZT-B50710D3-10P"
+            },
+            {
+              "preset_id": "bw-5070-ti-b859bf677bfc",
+              "board": "MSI Gaming Trio",
+              "freq_mhz": 2752,
+              "voltage_mv": 825,
+              "power_limit_pct": 83,
+              "vram_offset_mhz": 2000,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-22",
+              "notes": ""
             }
           ]
         },
@@ -7295,6 +7329,23 @@
               },
               "date_found": "2026-11-10",
               "notes": "-Krotik-, comment: identifies the same notebook model, reports 2625 MHz at 970 mV working; 960 mV felt less smooth. This is not the thread starter's different setting or two-day test. Longer stability coverage unknown."
+            },
+            {
+              "preset_id": "ada-4050-laptop-gpu-a905cba98313",
+              "board": "Thin GF63 12VE-665XPL RTX 4050  45w",
+              "freq_mhz": 2452,
+              "voltage_mv": 850,
+              "power_limit_pct": null,
+              "vram_offset_mhz": 1000,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-22",
+              "notes": "Daily Gaming (45W TGP): 850 mV @ ~2430-2445 MHz, VRAM +800/+1000 MHz; safe headroom vs 2500+ MHz crashes, balanced thermals for CPU."
             }
           ]
         },
@@ -7434,6 +7485,23 @@
               },
               "date_found": "2026-11-10",
               "notes": "rayw_reddit: Battlefield V/2042 stutters reduced. CPU UV later added; custom-mode issues remained under investigation. Not a confirmed fix for other laptops."
+            },
+            {
+              "preset_id": "ada-4090-laptop-gpu-f6cc628c2ee5",
+              "board": "Asus Rog Scar 16 (i9-13980HX)",
+              "freq_mhz": 2430,
+              "voltage_mv": 925,
+              "power_limit_pct": null,
+              "vram_offset_mhz": 900,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-22",
+              "notes": ""
             }
           ]
         }
@@ -7802,6 +7870,23 @@
                 "url": ""
               },
               "date_found": "2026-11-07",
+              "notes": ""
+            },
+            {
+              "preset_id": "amp-3090-1332570f2977",
+              "board": "PNY XLR8",
+              "freq_mhz": 1845,
+              "voltage_mv": 825,
+              "power_limit_pct": 104,
+              "vram_offset_mhz": 750,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-22",
               "notes": ""
             }
           ]
