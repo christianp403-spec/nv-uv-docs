@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "disclaimer_key": "CommunityDbDisclaimer",
   "generations": [
     {
@@ -4989,6 +4989,23 @@
               },
               "date_found": "2026-12-01",
               "notes": ""
+            },
+            {
+              "preset_id": "ada-4090-ab8cfa9b0ad2",
+              "board": "MSI Suprim Liquid X",
+              "freq_mhz": 2557,
+              "voltage_mv": 900,
+              "power_limit_pct": null,
+              "vram_offset_mhz": null,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-23",
+              "notes": "For Salad after crackdown on Power limiting"
             }
           ]
         },
