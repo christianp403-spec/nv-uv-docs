@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "disclaimer_key": "CommunityDbDisclaimer",
   "generations": [
     {
@@ -2822,6 +2822,40 @@
                 "url": ""
               },
               "date_found": "2026-12-22",
+              "notes": ""
+            },
+            {
+              "preset_id": "bw-5070-ti-a302dc18d849",
+              "board": "ASUS",
+              "freq_mhz": 2392,
+              "voltage_mv": 870,
+              "power_limit_pct": 83,
+              "vram_offset_mhz": null,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-26",
+              "notes": ""
+            },
+            {
+              "preset_id": "bw-5070-ti-65d0e03206a4",
+              "board": "ASUS Prime OC",
+              "freq_mhz": 2617,
+              "voltage_mv": 800,
+              "power_limit_pct": 83,
+              "vram_offset_mhz": 2030,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-27",
               "notes": ""
             }
           ]
