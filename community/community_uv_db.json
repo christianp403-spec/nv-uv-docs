@@ -6680,6 +6680,23 @@
               },
               "date_found": "2026-09-13",
               "notes": ""
+            },
+            {
+              "preset_id": "ada-4070-super-a7e4729754fc",
+              "board": "MSI",
+              "freq_mhz": 2730,
+              "voltage_mv": 925,
+              "power_limit_pct": null,
+              "vram_offset_mhz": null,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2027-01-01",
+              "notes": ""
             }
           ]
         },
