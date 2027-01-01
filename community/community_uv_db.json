@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "disclaimer_key": "CommunityDbDisclaimer",
   "generations": [
     {
@@ -1900,6 +1900,23 @@
               },
               "date_found": "2026-12-22",
               "notes": ""
+            },
+            {
+              "preset_id": "bw-5080-0ad86aafa2b9",
+              "board": "MSI RTX 5080 VENTUS 3X OC PLUS",
+              "freq_mhz": 3112,
+              "voltage_mv": 975,
+              "power_limit_pct": null,
+              "vram_offset_mhz": 3000,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-31",
+              "notes": "Stable in Steel Nomad & BF6"
             }
           ]
         },
@@ -3909,6 +3926,23 @@
               },
               "date_found": "2026-11-10",
               "notes": "Historical_Fish_6265, comment: same LOQ configuration as the thread starter, Performance mode, 1080p Ultra at 120 fps cap. CPU undervolt and clock limits also changed. Game and test duration unspecified."
+            },
+            {
+              "preset_id": "bw-5050-laptop-gpu-134086bbc6bf",
+              "board": "ASUS TUF-F16-FX608JHR",
+              "freq_mhz": 2602,
+              "voltage_mv": 875,
+              "power_limit_pct": null,
+              "vram_offset_mhz": 100,
+              "confidence": "user-submitted",
+              "report_count": 1,
+              "verified": false,
+              "source": {
+                "site": "NV-UV App",
+                "url": ""
+              },
+              "date_found": "2026-12-30",
+              "notes": "DRIVER UTILIZADO :  621.47\r\nESSA PLACA DE VIDEO É FULLPOWER \r\n\r\nUTILIZO O APLICATIVO :  GHELPR  JUNTO \r\nCPU INTEL 14650HX : PL1 35W - PL2 70W \r\nGU NVIDIA:  POTENCIA GPU 85W  BOOST DINAMICO 15W = 100W"
             }
           ]
         },
